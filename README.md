@@ -1,3 +1,20 @@
+## Live Project
+
+**Live Streamlit Application:**  
+https://depressiondetectionusingberttransformers-3a8tpdara6tb35ak6xnw7.streamlit.app/
+
+**GitHub Repository:**  
+https://github.com/HruthwikThota/Depression_Detection_Using_BERT_Transformers
+
+**Hugging Face Model:**  
+https://huggingface.co/funny007/depression-detection-bert
+
+### Project Resources
+
+- **Live Demo:** Try the BERT text classifier and conditional meme playback.
+- **Source Code:** Explore the application code and project files.
+- **Training Notebook:** Review the complete Kaggle model development and evaluation workflow.
+- **Trained Model:** Access the fine-tuned BERT model hosted on Hugging Face.
 # Depression Text Classification Using BERT Transformers
 
 ## 1. Project Overview
